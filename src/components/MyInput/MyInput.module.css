@@ -1,0 +1,36 @@
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.label {
+    font-size: 12px;
+}
+
+.input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* フォーカス */
+.input:focus {
+    outline: none;
+    border-color: #000;
+}
+
+/* エラー */
+.error {
+    border-color: red;
+}
+
+.errorMessage {
+    color: red;
+    font-size: 12px;
+}
+
+/* 無効 */
+.input:disabled {
+    background: #eee;
+}
